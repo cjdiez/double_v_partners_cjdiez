@@ -1,0 +1,35 @@
+{
+  "appTitle": "double_v_partners_cjdiez",
+  "@appTitle": {
+    "description": "DVP C10"
+  },
+  "homeScreenTitle": "Home",
+  "usersScreenTitle": "Users",
+  "addUserScreenTitle": "Add User",
+  "userDetailsScreenTitle": "User Details",
+  "name": "Name",
+  "lastName": "Last Name",
+  "birthDate": "Birthdate",
+  "address": "Address",
+  "addresses": "Addresses",
+  "addAddress": "Add Address",
+  "ok": "Ok",
+  "add": "Add",
+  "save": "Save",
+  "cancel": "Cancel",
+  "next": "Next",
+  "previous": "Previous",
+  "nameBirthDate": "Name & BirthDate",
+  "country": "Country",
+  "state": "State",
+  "city": "City",
+
+  "user": "User",
+  "noUsersFound": "No users found",
+  "userSavedSuccessfully": "User saved successfully",
+  "errorSavingUser": "Error saving user",
+  "typeAddressAndChooseCity": "Pls, type an address and choose a city",
+  "openMap": "Open Map",
+  "mapUnavailable": "Map unavailable",
+  "couldNotLaunchUrl": "Could not open map"
+}

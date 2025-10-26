@@ -1,0 +1,47 @@
+name: double_v_partners_cjdiez
+description: "A new Flutter project."
+
+# Prevent accidental publishing to pub.dev.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  shared_preferences: ^2.2.3
+  provider: ^6.1.2
+  geocoding: ^3.0.0
+  url_launcher: ^6.3.1
+  cupertino_icons: ^1.0.6
+  country_state_city_pro: ^0.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  mockito: 5.4.4
+  build_runner: 2.4.9
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+  rename: ^3.0.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/dvp-logo.jpeg"
+
+flutter:
+  uses-material-design: true
+
+  # Enable generation of localized Strings from arb files.
+  generate: true
+
+  assets:
+    # Add assets from the images directory to the application.
+    - assets/images/
