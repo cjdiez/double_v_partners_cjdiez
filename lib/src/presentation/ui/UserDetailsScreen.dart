@@ -29,6 +29,7 @@ class _UserDetailsScreenState extends State<UserDetailsScreen> {
 
     for (var i = 0; i < widget.user.addresses!.length; i++) {
       Address address = widget.user.addresses![i];
+      print('address: ${address.address}, ${address.city}, ${address.department}, ${address.country}');
       try {
         final addressParts = [
           address.address,
@@ -38,6 +39,7 @@ class _UserDetailsScreenState extends State<UserDetailsScreen> {
         ];
         addressParts.removeWhere((part) => part == null || part.isEmpty);
         final addressString = addressParts.join(', ');
+        print('addressString: $addressString');
         if (addressString.isEmpty) {
           if (mounted) {
             setState(() {
@@ -48,6 +50,7 @@ class _UserDetailsScreenState extends State<UserDetailsScreen> {
         }
 
         final locations = await locationFromAddress(addressString);
+        print('locations: ${locations}');
         if (mounted) {
           setState(() => 
             locations.isNotEmpty ? _locations[i] = locations.first
@@ -64,7 +67,7 @@ class _UserDetailsScreenState extends State<UserDetailsScreen> {
 
   Future<void> _launchMapUrl(Location location) async {
     final Uri url = Uri.parse(
-        'https://www.google.com/maps/place/${location.latitude},${location.longitude},7.21z');
+        'https://www.google.com/maps/place/${location.latitude},${location.longitude}');
     if (!await launchUrl(url)) {
       if (mounted) {
         showErrorMessage(context, AppLocalizations.of(context)!.couldNotLaunchUrl);
